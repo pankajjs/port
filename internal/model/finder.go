@@ -4,12 +4,13 @@ import (
 	"log"
 	"strconv"
 
+	"github.com/pankajjs/ports/internal/types"
 	"github.com/shirou/gopsutil/v4/net"
 )
 
 type PortFinder struct{}
 
-func (pf *PortFinder) Execute(input CmdInput) {
+func (pf *PortFinder) Execute(input types.CmdInput) {
 	args := input.Args
 
 	if len(args) != 2 {

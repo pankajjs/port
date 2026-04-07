@@ -4,8 +4,8 @@ import (
 	"log"
 	"os"
 
-	"github.com/pankajjs/ports/internal/model"
-	"github.com/pankajjs/ports/internal/utils"
+	"github.com/pankajjs/ports/internal/factory"
+	"github.com/pankajjs/ports/internal/types"
 )
 
 func main() {
@@ -16,7 +16,7 @@ func main() {
 		return
 	}
 
-	input := model.CmdInput{Args: args[1:]}
-	cmd := utils.CmdFactory(input.Args[0])
+	input := types.CmdInput{Args: args[1:]}
+	cmd := factory.CmdFactory(input.Args[0])
 	cmd.Execute(input)
 }
