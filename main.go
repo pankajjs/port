@@ -4,8 +4,8 @@ import (
 	"log"
 	"os"
 
-	"github.com/pankajjs/ports/internal/factory"
-	"github.com/pankajjs/ports/internal/types"
+	"github.com/pankajjs/port/internal/factory"
+	"github.com/pankajjs/port/internal/types"
 )
 
 func main() {

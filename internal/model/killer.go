@@ -4,8 +4,8 @@ import (
 	"log"
 	"strconv"
 
-	"github.com/pankajjs/ports/internal/types"
-	"github.com/pankajjs/ports/internal/utils"
+	"github.com/pankajjs/port/internal/types"
+	"github.com/pankajjs/port/internal/utils"
 )
 
 type Killer struct{}

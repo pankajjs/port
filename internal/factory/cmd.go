@@ -3,8 +3,8 @@ package factory
 import (
 	"log"
 
-	m "github.com/pankajjs/ports/internal/model"
-	t "github.com/pankajjs/ports/internal/types"
+	m "github.com/pankajjs/port/internal/model"
+	t "github.com/pankajjs/port/internal/types"
 )
 
 func CmdFactory(name string) t.Cmd {

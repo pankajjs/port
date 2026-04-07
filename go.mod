@@ -1,4 +1,4 @@
-module github.com/pankajjs/ports
+module github.com/pankajjs/port
 
 go 1.24.5
 
