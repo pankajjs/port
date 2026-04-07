@@ -5,7 +5,7 @@ import (
 	"strconv"
 
 	"github.com/pankajjs/ports/internal/types"
-	"github.com/shirou/gopsutil/v4/net"
+	"github.com/pankajjs/ports/internal/utils"
 )
 
 type PortFinder struct{}
@@ -23,15 +23,10 @@ func (pf *PortFinder) Execute(input types.CmdInput) {
 		log.Fatalln("Invalid PORT")
 	}
 
-	con, err := net.Connections("all")
+	c, err := utils.GetConnection(uint32(port))
 	if err != nil {
 		log.Fatalln(err)
 	}
 
-	for _, c := range con {
-		if c.Laddr.Port == uint32(port) {
-			log.Println(c)
-			return
-		}
-	}
+	log.Println(c)
 }
